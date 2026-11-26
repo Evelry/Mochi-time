@@ -1,4 +1,4 @@
-# Mochi ERP — PHP Native MVC + MySQL
+# Mochi — PHP Native MVC + MySQL
 
 Project ini dibuat berdasarkan `database.sql` yang dilampirkan. Struktur database memiliki modul pengguna, kategori, produk, pesanan/detail pesanan, mutasi stok, akun rekening, dan jurnal keuangan.
 
